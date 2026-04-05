@@ -1,16 +1,17 @@
-body {
+body{
+    margin:0;
     font-family: Arial, sans-serif;
-    background: linear-gradient(to right, #4facfe, #00f2fe);
+    background: linear-gradient(135deg, #2c003e, #4a0072);
+    height:100vh;
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100vh;
 }
 
-.container {
-    background: white;
+.container{
+    background: linear-gradient(135deg, #2c003e, #4a0072);
     transition: 0.3s;
-    padding: 30px;
+    padding:30px;
     border-radius: 15px;
     text-align: center;
     width: 320px;
@@ -48,6 +49,5 @@ button:hover{
     margin-top: 20px;
     display: flex;
     justify-content: center;
-    align-items: center;
+    align-items:center;
 }
-
